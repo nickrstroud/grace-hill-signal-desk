@@ -1,5 +1,38 @@
 [
   {
+    "id": "pzV25WTmEyZDRabWM_b2M9NQ",
+    "title": "Private Dinner: AI in Property Management and Accounting",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSktld2NkRG5Xc3pHeUpFVm5QZHdHRlhWcGJLUi1JSWhTa2JxNmFjUk1hWUc3S0NsbmtFeWwtZ0YyTzlPaU1PbEg2bmgzOTJFMlpkQkdXNjhDSHlBNmFwTXpsRUJEUHdnc2l6bWVFdkVfRDh5S2lZMUp2RGg1cjNta3cxNVJqZWxmNF85Yl9TdVVJM2FZMVpSanVWUDllTm1HWjh1Um5IeTV5d0dVd2hOUkdpWHpyakw4d01SX3ZsWnVNa2d4Zmc?oc=5",
+    "sourceName": "Superpower Daily",
+    "publishedAt": "2026-11-28T16:45:35.000Z",
+    "analyzedAt": "2026-11-28T20:42:54.393Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Superpower Daily covered a private dinner on AI in property management and accounting, highlighting sector interest in AI adoption for operational efficiency.",
+    "angle": "Property management operators are actively exploring AI solutions for core operations; a signal that tech modernization and AI-driven tools are becoming table-stakes in the sector.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "rZGtWa2RTY0ZwalJnP29jPTU",
+    "title": "AI Rent Email Led to Eviction: What WRAL Found (Nov 2026)",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVzlkdEI0UWNRSFVWSWt0bVN6Nm1BRVdDMGp1Ykt4U3htZ3NYeThnUFBVMmxXOUlwdXJSZVR6ajRXcmEzcE9kQUJGclB4ZjM2NWRhRUdnQlR0b3FZM3FCYy1NMy1nUlFkVHBQeHZOVDNjeWlZTDhYZnJTdU1hZktlS3VHdkdkVkdScFpjRg?oc=5",
+    "sourceName": "explainx.ai",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "analyzedAt": "2026-11-28T20:42:52.334Z",
+    "updateType": "legal",
+    "relevance": 2,
+    "summary": "AI-generated rent collection emails contributed to an eviction case under media scrutiny, raising concerns about automated communications and fair-housing compliance in rent collection workflows.",
+    "angle": "Operators using AI for tenant communications face reputational and legal risk if systems generate non-compliant or aggressive messaging; training and policies ensure leasing and service teams handle sensitive communications correctly.",
+    "play": "training",
+    "products": [
+      "training",
+      "policies"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "WVJFaEZUekZVZURObj9vYz01",
     "title": "San Rafael expands tenant protections for storm season",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGxBVkx5bTY0UXExNzF2OEp2TndBWkY3dUFEYTBxdDNlX1BNNjhELV9zMWU4U21WUFV2UFFJOXAyQk1uZ1hNZUFoR2xUZTMxSm9IWmRCYVlSMncwTTdMNGxwS3pTY2dYY21NYVYyUHZ4ZHMtUS1RdHJ4U1MtMnM4RjBHRkxNcVpVX3VYREhFTzFUeDNn?oc=5",
@@ -96,6 +129,23 @@
     "angle": "Improving fundamentals with constrained capital and supply tightness create urgency for operators to optimize existing asset performance and staffing efficiency.",
     "play": "none",
     "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "WM05EUk5hVlZLV1VJP29jPTU",
+    "title": "Miami condo owners kicked out illegal short-term rentals despite city’s fumbling",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlVQTi04TTdQZ0lmcS1mSkU0bW1NU2ctOC0wNW9iOVVUempiZEt0OWI1aE9IT25ZT01Wd1hMSVhzcWNxaXUtdC1BbVU1MkNtMHdsWFJYaE5fVE5xZVdmLWhuaUtPTnZTRmtHUzZLZXJJbWVDclVxM1l3cUZGT1F3X0dTRXhiX09YMjAtM1Zhc1Y1RmdZ0gGUAUFVX3lxTE9veTIzZnN0QlM5MVk2OWd4YlFCMkRtUHNCTEhDc19PQVJfdGQtN2ZJTVduZS1tZF9XMG9QM2hoNTNERTlxVTNJQmtCQ1NXWGY3YUZjcmhEVHFqZHdqQnZXYlNUMUdwYXhUQVBkWVlEUFpqdVNOeWVhNU1NQ1ZEcnhsME5WOEJkS2hzZTV3NDRNaVVKWUI?oc=5",
+    "sourceName": "Miami Herald",
+    "publishedAt": "2026-11-25T20:30:00.000Z",
+    "analyzedAt": "2026-11-28T20:42:52.334Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "Miami enforces crackdowns on illegal short-term rentals in residential buildings, impacting property owners and operators who must ensure lease compliance and resident usage rules.",
+    "angle": "Operators in markets with strict STR bans need clear policies and resident education to prevent lease violations and maintain compliance with local ordinances.",
+    "play": "policies",
+    "products": [
+      "policies"
+    ],
     "mentionedAccounts": []
   },
   {
@@ -201,6 +251,23 @@
     "play": "training",
     "products": [
       "training"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "hoWWVTMXpjelJ3VHc_b2M9NQ",
+    "title": "Ask Altagracia: What kind of problems in my NYC apartment qualify for a rent abatement?",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XVTlXeDhQNVluVWZ2UGlCSnhVY1M5UDJES3pJVUlyNkZXTzZQSVhFMGgzVDZvbTdUNE1hbFFiMXpVMlFkWExta0RxMmFsVkR0ZWlURzJXTjdPR0twUDVUSXk0OGY1R2RTQzlFZjV1QXhYeS1zczRwTw?oc=5",
+    "sourceName": "Brick Underground",
+    "publishedAt": "2026-11-25T08:00:00.000Z",
+    "analyzedAt": "2026-11-28T20:42:52.334Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "NYC rent abatement rules outline conditions under which tenants can claim rent reductions for apartment defects and maintenance issues. Property managers must understand and comply with these tenant-protection standards.",
+    "angle": "NYC operators need clarity on habitability standards and rent abatement triggers to manage tenant disputes and maintain compliance; policies and training on these rules protect against costly disputes.",
+    "play": "policies",
+    "products": [
+      "policies"
     ],
     "mentionedAccounts": []
   },
