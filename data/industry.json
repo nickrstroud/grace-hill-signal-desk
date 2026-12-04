@@ -1,5 +1,75 @@
 [
   {
+    "id": "0xUVNTMXZjMU50WXc_b2M9NQ",
+    "title": "Multifamily Investing in ‘27: Is This the Start of a Down Cycle? - Multi-Housing News",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWEtjRFVmS0hYMDFBendoVkJoNjhnRHdydmh2MHVxVTJLN2pTNTE0WUl2QUdCNU1NWXFCRnB4UGh2M1dSdTNScHB5ck5naTRfcHRCVHl4VUo4S0dxZmlfeTV4VnBGd2ZWTEZTUmlibnltLWhKYzdoUy0xN0tYZ2VHVThQTllsZk4yY0ZBNXQyWFlqbm1QSS1vc1NtYw?oc=5",
+    "sourceName": "Multi-Housing News",
+    "publishedAt": "2026-12-04T14:11:41.000Z",
+    "analyzedAt": "2026-12-04T21:19:34.105Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "2027 multifamily investment outlook raises concerns about whether the sector is entering a down cycle amid capital market uncertainty.",
+    "angle": "Economic uncertainty in 2027 means operators need better data and insight on local market conditions, competitive positioning, and leasing strategies to protect occupancy and revenue.",
+    "play": "market-analysis",
+    "products": [
+      "market-analysis"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "HVG5kTldUVXhRWGQzP29jPTU",
+    "title": "Apartment Rents Rise 10 Quarters After New Construction Falls",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcElkajJ3Ri16UEdVVm5zcHBrZWpFTm5BWTNyRnN5VVQwWHhpY3FvN0RaLWk0X29CUzRKeWxOd1Y5bFJtRUh0MVRrVFJOMmo2MEpNVUw1TVNoSW50c2EzUEptZEtQVjAyV19id1dvQmMwdWhKa3lIOHZsS01FOGppazlIWFVvTV9lZmFuRDh6YXdGTndNWTUxQXd3?oc=5",
+    "sourceName": "Globest",
+    "publishedAt": "2026-12-04T11:01:46.000Z",
+    "analyzedAt": "2026-12-04T21:19:34.105Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Apartment rents have risen for 10 consecutive quarters as new construction has fallen, indicating a supply-constrained market with upward pricing pressure.",
+    "angle": "Tight supply and rising rents create urgency around leasing efficiency, pricing power, and revenue optimization—key conversations for multifamily operators planning 2027 strategy.",
+    "play": "market-analysis",
+    "products": [
+      "market-analysis"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "eWNFUkxjMVl4T0dwMz9vYz01",
+    "title": "Property Management Software Market: How AI And Cloud Tools Are Changing Rental Operations",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TWWQ0VVc0aGtrWWZ2UVdiQU05VF80LTcwN0V3YjdReDc4TU05VnBfWTZ0YnI2WWN4TThvRkJTejg4QldGakpxVFEtVy1nLU1SSHZvRjB5NUt0YktfQkFRSU5OODk0WGUwRnQ5WXdqc0cycERLc1YxOGp3?oc=5",
+    "sourceName": "SNS Insider",
+    "publishedAt": "2026-12-04T09:26:21.000Z",
+    "analyzedAt": "2026-12-04T21:19:24.432Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "AI and cloud-based property management software are transforming rental operations, with operators increasingly adopting automation and data tools to streamline leasing, resident service, and maintenance workflows.",
+    "angle": "Major operators are investing in AI and cloud tools to optimize daily rental operations. This is a natural opening to discuss how Grace Hill's training, policies, and virtual tools complement and reinforce broader tech adoption.",
+    "play": "technology",
+    "products": [
+      "training",
+      "policies",
+      "virtual-tools"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VEozVjIxTldrZzFkdz9vYz01",
+    "title": "MAA, Brookfield, RPM to pay $434,000 to settle DC’s junk-fee allegations",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT3hlb2hFVVg5dnpDVGhlY1RQa3VyTkYwOEgzeDRoRXVhVXhyVGNucFRJcXB0UDN0LTlrQUlwckdzMnNVdl9YdHJrdVRYR014NVFzdTdSVXlSYWw2TmM5VDV5d3h2SXdsLVVHYjJzV0w5dUk3SXBiRmxoVnRuYnZTcFFGbGZZVTJ3V21NWkg1dw?oc=5",
+    "sourceName": "Multifamily Dive",
+    "publishedAt": "2026-12-03T21:10:29.000Z",
+    "analyzedAt": "2026-12-04T21:19:29.460Z",
+    "updateType": "legal",
+    "relevance": 2,
+    "summary": "MAA, Brookfield, and RPM settled DC junk-fee allegations for $434,000, highlighting regulatory scrutiny of hidden and surprise fees in multifamily leasing.",
+    "angle": "Operators face growing compliance risk around lease transparency and fee disclosures; this settlement shows DC enforcement is active and sets precedent for other jurisdictions to follow.",
+    "play": "policies",
+    "products": [
+      "policies"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "WGxOYmtsdGIycFFkdz9vYz01",
     "title": "Berkeley Heights Rent Stabilization Ordinance Expected Early Next Year; Draft to Be Released Before Introduction",
     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPd1pmRzZnQzdUQXgwSmtqN1JBMTRGSjFpSFBheW5TUTlmOGM5ajZYWDB5WHNiWkZET0E1dmhwN0dpWURIakZrU1BfeWhEa2RHMy1hTlhETGI1ZmM3OHRoOFctRDZtR0c1TG9ncW9XeUQ0cTloaktPUUpIa2NEYmdueVlwazZEdV9SbWRiYWxMdkFDb1huVkhnN21vY1NmRlVkckNQU3kxbmx3VFJPVnFSWkFoSUpZNDI3MGFQMmRfSFMzazY0RDc3b2pseWpLeUZOeFFLb2xOUWRvRjVxYVFnTXNHMEIxOFFLYWplM0ZvRzZFT3FNbWlqb01ITjlIVVJ3cU1MeDVBVjM1dS1mSXlNbkltb2pQdw?oc=5",
@@ -50,6 +120,23 @@
     "play": "market-analysis",
     "products": [
       "market-analysis"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "5KalEwOU9PWEJNY3c_b2M9NQ",
+    "title": "Commercial real estate leaders risk costly repercussions from underestimating cyber threats",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnhsalNpeTRZdXJQVFBqWWNuYzVSb042aUVEdjV1RzZPbnRRZHl2UGpGNGRYelRzeTBjMkNkLUNQX25NNTdKVjVBRVRDYWJLdEVQSS13ZzlPSnE0YXdiY0xCbzRXa1V3TENRRFBQZTFZLUlmNXdNWkJPSXMtLU1KTW9fZXZsVEVvTEEybmhGLUViQ3ZEV3p5eWZwb3VQYl94bTk5SmpfSTJOSURRTEFJaVNUQnUzTnJjQ09OOXBMcw?oc=5",
+    "sourceName": "Deloitte",
+    "publishedAt": "2026-12-03T08:51:10.000Z",
+    "analyzedAt": "2026-12-04T21:19:34.105Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "Deloitte warns that commercial real estate leaders underestimate cyber threats and risk costly repercussions from security breaches.",
+    "angle": "CRE operators managing resident data, payment processing, and digital leasing tools need robust cybersecurity policies and staff training on data protection and incident response.",
+    "play": "policies",
+    "products": [
+      "policies"
     ],
     "mentionedAccounts": []
   },
@@ -122,6 +209,21 @@
     "products": [
       "policies"
     ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "JdFpsQkVjbkJGYm1NP29jPTU",
+    "title": "Camden Property Trust confirms Q3 2026 performance aligns with guidance",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3c3TW1CYVluYmoxUmpGd2t1QTdESG5Ba3JmelJFNFFuZXRMbEZZMmRvSzF2eUhVUFpwUDBRS0VIdEhpbThGUnREcDRfWUFMMmpVNTJnUG9Vekp6T3VpS2pFaDZqbjl4ckNnS0RqMGNydHRmellHbzVzb0p2NVh4QjY1LUtRbUVndEFRWjhJa0VCTmZhZGZJUlNKb0IybVlTbnhpWkdoV09ybXItNDk2VzFzUDExdXItZlBEcnBFbmM?oc=5",
+    "sourceName": "scanx.trade",
+    "publishedAt": "2026-12-02T15:32:59.000Z",
+    "analyzedAt": "2026-12-04T21:19:24.432Z",
+    "updateType": "earnings",
+    "relevance": 1,
+    "summary": "Camden Property Trust Q3 2026 earnings confirm performance is on track with guidance, reflecting stable operations in the current market.",
+    "angle": "Camden Living is a key account; confirming strong Q3 performance may create an opening for a proactive renewal or expansion conversation around best-in-class operations.",
+    "play": "retention",
+    "products": [],
     "mentionedAccounts": []
   },
   {
@@ -212,6 +314,21 @@
       "policies",
       "virtual-tools"
     ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "bk5MTVRCb1oyNUZjdz9vYz01",
+    "title": "Re-Leased Secures $120 Million Investment Led by FTV Capital to Bring Agentic AI to Commercial Real Estate",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcExqU2ZmeHF2Yk1ZLWh4Mi1PZmNYZmtuTjBhZlBtZ1NmcEZzTEhxZ1pYUmZ4OHpmdkxBM0YxS3Nqa2RUeHdEeU05cTZJTmIzOHRFcEZiNFFhbHJpa0l2UGtUVTY4dlBpRlIzV3JpVW8xdkV4ZXQwa2FPUFdxZVpGSUozaEtyTnNLMTBoZ25Fcw?oc=5",
+    "sourceName": "Yahoo! Finance Canada",
+    "publishedAt": "2026-12-01T15:00:00.000Z",
+    "analyzedAt": "2026-12-04T21:19:29.460Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Re-Leased raised $120M for agentic AI in commercial real estate, signaling accelerating AI and automation adoption across the CRE sector.",
+    "angle": "Large operators are investing heavily in AI-driven leasing and operations tools; Grace Hill customers should evaluate how AI-powered training, policies, and virtual tools fit into their tech stack.",
+    "play": "none",
+    "products": [],
     "mentionedAccounts": []
   },
   {
@@ -532,6 +649,23 @@
     "relevance": 2,
     "summary": "San Francisco is considering heightened regulations on rental housing, which could limit landlord upside despite rising rents in the market.",
     "angle": "Regulatory pressure in San Francisco may require property teams to update lease language, disclosure practices, and renewal notices.",
+    "play": "policies",
+    "products": [
+      "policies"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "k1UkVaV1UwbzRkRGc_b2M9NQ",
+    "title": "Whispers of heightened regulations dilute upside for landlords amid rising rents in San Francisco",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaU1XNXdGX1pMTTBnSGZNSU93NXp2SF9nOThVaWEzSVk0SmFBbjBNS1lpUHV5blRHRXM0OUV3SkgydllxWXozU19fX1lzSjN5OXBuVm1NbjdCSnN3X09KUmtsWXRseEJzWGlTbnJ6SWxZWlhaZWZaUU5SWndhMzY2ZExjdEZFN2x5OGFPbVNKWGw0TndTSUwyMkxVUHYxeERvLVI5REZWU0o4dDg?oc=5",
+    "sourceName": "The Real Deal",
+    "publishedAt": "2026-11-29T13:00:00.000Z",
+    "analyzedAt": "2026-12-04T21:19:29.460Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "San Francisco is moving toward heightened rental housing regulations that may cap landlord upside despite rising rents in the market.",
+    "angle": "Landlords and operators in rent-controlled markets need clearer policies and training on complex local rules; this trend is spreading and affects leasing and pricing decisions.",
     "play": "policies",
     "products": [
       "policies"
