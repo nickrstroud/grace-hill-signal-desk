@@ -275,5 +275,72 @@
     },
     "doneWhen": "Training + Policies agreement signed (or pilot start date confirmed) AND Reputation Mgmt renewed on multiyear term.",
     "generatedAt": "2026-11-12T20:37:54.947Z"
+  },
+  "a_ld4eb6": {
+    "signalId": "a_ld4eb6",
+    "account": "Dolben",
+    "signalTitle": "Portfolio divestiture",
+    "play": "protect_renewal",
+    "goal": "Confirm Realync coverage across remaining portfolio, offset potential seat loss from Naples divestiture, and open expansion conversation on Training and Mystery Shopping for leasing and operations teams.",
+    "owner": "Account Manager + Customer Success Manager",
+    "contactRole": "VP of Marketing",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Log signal in CRM: Dolben portfolio divestiture (Inspira Apartments, Naples, FL, $71.75M). Confirm whether Inspira was active Realync user and impact on seat count.",
+          "Review current Realync contract: seat/unit count, renewal date, coverage by region. Identify which properties should offset Naples loss.",
+          "Brief Customer Success for Realync adoption status, video production trend, and any usage or engagement patterns flagged in past 12 months."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "CS check-in: Confirm Inspira's Realync usage (video count, regional training participation), any onsite team feedback, and engagement level before sale.",
+          "Confirm Account Manager leads renewal and expansion; flag to Director, Account Management if divestiture signals broader portfolio rationalization or multi-year renewal rescope conversation needed."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Email [VP of Marketing]: Lead with portfolio news; ask about Inspira's role in Realync program and broader strategy; position as a check-in on video leasing momentum across remaining 69+ communities and opportunity to expand to other teams."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Call with [VP of Marketing]: Confirm Realync seat count post-divestiture, regional expansion plans, and leasing team turnover trends. Present expansion proposal: Training (leasing and onsite role-based curricula) + Mystery Shopping (tour quality assurance across portfolio) bundled with current Realync program, with multi-year option that locks pricing and adds regional training credits.",
+          "Prepare proposal deck: show 4,000 annual videos and 400,000+ views as proof of Realync stickiness; map Training and Mystery Shopping to existing in-person training practice and leasing contests; include multi-year vs. annual pricing."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log renewal forecast in CRM: renewal date, seat retention/loss from Naples, expansion products discussed, close date for decision. Set success measure: multi-year Realync renewal signed + Training and Mystery Shopping pilot agreed by [close date]."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Realync momentum at Dolben—and a quick thought on leasing quality across the portfolio",
+      "body": "Hi [VP of Marketing],\n\nI saw Dolben's recent divestiture of Inspira in Naples and wanted to check in. With nearly 4,000 Realync videos produced last year and 400,000+ views across your communities, your onsite teams have really embedded video into the leasing engine.\n\nQuick question: Was Inspira part of that program, and how are the remaining 69+ communities scaling? I'm also thinking about the next layer—your teams already run training and leasing contests. Have you explored adding mystery shopping to validate tour quality across the portfolio, or expanded training to your service and maintenance teams?\n\nWould be great to reconnect and talk through what's ahead for 2027.\n\nBest,\n[Account Manager]"
+    },
+    "slack": "Dolben divested Inspira (Naples, $71.75M)—potential seat loss on Realync. Play: protect core renewal, confirm remaining portfolio usage, and expand Training + Mystery Shopping off existing in-person training practice and leasing contest infrastructure. Account Manager leads; CS to flag Inspira usage trend and team feedback before call. Need to understand if this is single-property rationalization or signal of broader strategy.",
+    "crmTask": {
+      "title": "Dolben: Portfolio Divestiture (Inspira, Naples) – Realync Retention & Expansion Opportunity",
+      "due": "In 7 days",
+      "notes": "Dolben divested Inspira Apartments (Naples, FL) for $71.75M. Active Realync user: 4,000 videos, 400,000+ views annually. Whitespace: Training (leasing, onsite), Mystery Shopping (tour QA), Reputation Mgmt + Surveys. Renewal strategy: confirm post-divestiture seat count, propose multi-year Realync + Training + Mystery Shopping expansion. Sponsor: VP of Marketing."
+    },
+    "doneWhen": "Multi-year Realync renewal signed and Training + Mystery Shopping pilot expansion agreed by [close date].",
+    "generatedAt": "2026-12-08T02:45:18.019Z"
   }
 }

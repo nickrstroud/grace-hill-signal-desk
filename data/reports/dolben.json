@@ -1,0 +1,21 @@
+[
+  {
+    "company": "Dolben",
+    "runAt": "2026-12-08T02:45:02.950Z",
+    "source": "daily",
+    "headline": "Dolben divested Inspira Apartments (Naples) for $71.75M—portfolio rationalization signal; monitor for further sales or strategic shifts",
+    "signals": [
+      {
+        "category": "Portfolio divestiture",
+        "updateType": "ma",
+        "play": "retention",
+        "score": -1,
+        "summary": "Dolben sold Inspira Apartments in Naples, FL (reported at $71.75M in multiple sources). This is a property-level divestiture from a 70+ community portfolio. While not a full portfolio sale or acquisition, it signals active portfolio management and potential seat loss.",
+        "suggestedAction": "Contact John Schroeder (VP of Marketing) to understand the divestiture rationale and broader portfolio strategy. Confirm whether Inspira was using Realync and clarify if this is part of a larger rationalization; ask if remaining properties are expanding Realync usage to offset any seat loss. Use this as a conversation starter on protecting the core relationship and expanding to Training/Mystery Shopping across the remaining 69+ communities.",
+        "sourceName": "Hoodline",
+        "sourceLink": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSU55QzRrWkFXOFJpTVhocFhFVWoySlFlbGR6QW94cVp2OEl3N0RZVDY3Z1ZkMkowY2Y4MTE2R3RJQUFkdFpoVVFQTGotNThrVVFwVUt3bEEtbEVYaFV1eWUtNUNmMjFvUG9uZ0FEcFdfM2ZOQXRFSXdnZWhVWWlEeEFmMTV5NnZEbFZBaVBXdnA0NkNDYzJvUWIyX1Z5Zw?oc=5",
+        "publishedAt": "2026-12-07T20:55:11.000Z"
+      }
+    ]
+  }
+]
