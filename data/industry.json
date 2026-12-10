@@ -1,5 +1,163 @@
 [
   {
+    "id": "A0V25ORk5GODNWVkk_b2M9NQ",
+    "title": "Urbana residents consider rent control as Illinois bill proposes lifting ban - CU-CitizenAccess.org",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEZDOHN2TVoybXJKWXVTdXBlZ1dsZTdzdG95ZG5mLWRxOVZiYVNueU9rRkl4cTBFZG9rbnYxYW1pZHZFZG5nSDQ4WnJsRGkxUjVCY3JWaGFsZWVvOHllZFJUN1ZTZmJNOGJ6anAxY29fTElvMWctUjQwSWhpczhIdkhZSFN3akNmVGE0MEYzd2E1eVUzRlVRajB4ZExSdHVGLXVHOTc4SkM1SS04WnNFNF83VVI?oc=5",
+    "sourceName": "CU-CitizenAccess.org",
+    "publishedAt": "2026-12-09T19:03:04.000Z",
+    "analyzedAt": "2026-12-10T03:53:34.707Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Illinois bill proposes lifting the state's rent-control ban, with Urbana residents considering local rent-control measures. This signals potential policy changes affecting rent-setting and lease management.",
+    "angle": "Rent-control and tenant-protection rule changes require operators to update policies, lease procedures, and training for leasing and service teams on new compliance requirements.",
+    "play": "policies",
+    "products": [
+      "policies",
+      "training"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "eTF0Y1dSWVYxQjZTQT9vYz01",
+    "title": "Exclusive | NYC tenant claims his landlord illegally boosted $410-per-month stabilized rent to $5,095",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU0FlbEszbnNjdFh1cXJ3SFhwSVliQ2x0cmlIc0hTZXN1eVNlU3lUbFJtNXVvd0pYSVExbUtCR3Npd1VLbWdTS3d0WDlqZk9iZGxqYmJyWFROdF9vSXl6dTZBcjE2X1V3NXRVMElQYUliaWZnenUyaUpfYmhUTVFfaGp0VFhESEVtZWR6NkVlUE0ybFo1TlVFYXVXa003bmFibVdZZjUxbzIxZG5peEhxOHZGay1tcWRYV1B6SA?oc=5",
+    "sourceName": "New York Post",
+    "publishedAt": "2026-12-09T18:41:00.000Z",
+    "analyzedAt": "2026-12-10T03:53:34.707Z",
+    "updateType": "legal",
+    "relevance": 2,
+    "summary": "NYC tenant alleges illegal rent increase on a stabilized lease from $410 to $5,095 per month. This highlights fair-housing and rent-regulation enforcement risks for operators managing rent-controlled units.",
+    "angle": "Rent-regulation violations expose operators to litigation and regulatory scrutiny; policies and training on fair-housing rules, lease compliance, and rent-increase procedures are critical risk mitigation.",
+    "play": "policies",
+    "products": [
+      "policies",
+      "training"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "5KU1NtWjVPRVpwVVE_b2M9NQ",
+    "title": "New ordinance gives tenants right to withhold rent",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkN3MGtjcHAxSnpoalFydDJQaEs0RHBfbS1lc01lbnd3UkNCcjZTVDBjR0RSQVlvaXZYZ1FyQmNfUkxIUWkxUElLWGJDMm1sRmZkY1JfQ0lxSmxaV0FhVXNNYXZEWUpkRGRQNnozbjhzWGpKMDlZdWtvZ1d6czhtYVJZbjE5Z1pSbnJSSmZ5OEZpUQ?oc=5",
+    "sourceName": "The Oracle",
+    "publishedAt": "2026-12-09T17:16:40.000Z",
+    "analyzedAt": "2026-12-10T03:53:34.707Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "A new ordinance grants tenants the right to withhold rent, expanding tenant protections. Operators must update lease language, collection procedures, and staff training to comply.",
+    "angle": "Rent-withholding rights change how leasing and service teams manage collections, disputes, and resident interactions; policies and training need urgent updates to ensure compliance.",
+    "play": "policies",
+    "products": [
+      "policies",
+      "training"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "HUTJaVFZCU2pnemR3P29jPTU",
+    "title": "Apartment Market: Rent Growth Improving, but Wide Coastal vs. Sun Belt Gap Remains",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmR5bi1FdzZIMzIzcjVJNjlnYlJUcFdmc1pvVkk1X21kOHV4akd2RG9JZHR1eVdBcG56ZzEyMWpnWkR6M0t4X09kV3d4TV9vUFhNdVZua0NKWm01Nm1TZUdfUXltOWYwelZsa1Z6ZGtVcEJlYTJEdmFtN09YN2h3Q0drOXZYUWVSZExEdWJRT2dveWVQWG9GemlsZjhXa1FzYUlNLXRzRkNHRnNNeTNLb1FHSlZZOVZMUGQ2ZTVBSjgzdw?oc=5",
+    "sourceName": "Builder Magazine",
+    "publishedAt": "2026-12-09T15:43:59.000Z",
+    "analyzedAt": "2026-12-10T03:53:34.707Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Apartment rent growth is improving but shows significant divergence between coastal and Sun Belt markets. This market dynamic affects pricing strategy and leasing priorities across regions.",
+    "angle": "Market rent divergence is a key input for regional pricing and leasing strategy; Grace Hill's market-analysis tools help operators benchmark performance and adjust to local conditions.",
+    "play": "market-analysis",
+    "products": [
+      "market-analysis"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "UVdrZHRTbkl3U2xaUj9vYz01",
+    "title": "Bevado Raises $10M to Automate Resident Operations Across Rental Portfolios",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWdzMEdLSHZBSC13UGl2dFhONGM3bkx5cHlGemxwUldIVFlJc2I2bGNWR3BuYk1LckwwbkdLaW5VTlhmY2cyckJyVW9OSGVCOE43V0hyV3NDWFc4QXZIWkFOZUVKdlRaVVZzc3FGTS1fWXhBekpYZEllQ002al8zNm5URldBcUtuVENjcUllV1lFX25KS1ByMmlLVUN0ZEJRX19jRzJnNllGaFBDMWhKaXEtZ0gtSEVnYkM3dmN1RmlQWkdtSnIwSlZR?oc=5",
+    "sourceName": "AlleyWatch",
+    "publishedAt": "2026-12-09T14:30:26.000Z",
+    "analyzedAt": "2026-12-10T03:53:28.045Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Bevado raised $10M to automate resident operations across rental portfolios, signaling growing market demand for automation in multifamily back-office and operational workflows.",
+    "angle": "Operators are investing in automation to streamline resident-facing and operational tasks. Grace Hill's integration with property-tech ecosystems and AI-driven solutions like Gracie (policies) position customers to compete with these emerging automation platforms.",
+    "play": "technology",
+    "products": [
+      "policies",
+      "virtual-tools"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "k1ZGpocWNXaG5lVVU_b2M9NQ",
+    "title": "2027 Multifamily Investment Outlook is at the Crossroads of Vastly Improving Market Fundamentals, Uncertain AI Picture, and Volatile National Political Landscape",
+    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNY040MVRqV3dMRWdNa1djemhqYlhONUtQSFRHQlpZbllhUDlQRGZGMTEyTGJ1NXUyalFZeGdSZ2NkUl9SdlRPbzliTVN4a2s3OC1KSTVmTlFGT1IzYUs2YlM4UVVzVFBJTUZOSTZ2U0tyb3hadHJSMS1XU09KbVBvbjNwMXVsMnYtdUoxSTVRUFlMUmJCWGZsYkdvQy1td0F3bFdsbHBNdzIzOEVxUlZFTmRHMFh4UXNkUW5hOUVGb1ljU21QbURodlQzTXJHaVk3UU9OZHNfSUFEUElBbGd0dkViVFZNVHNjVVZpdDRudzJYV3BKUEFubUkxX1BKNkZyYzNGVVVlRkQxMHpZQmNxek1KVjdadlRQQ3o5ZGpyU2xyZUppTVJSNkZzWGxKcU5tVzY5djhqcWhneUU?oc=5",
+    "sourceName": "PR Newswire",
+    "publishedAt": "2026-12-09T13:53:00.000Z",
+    "analyzedAt": "2026-12-10T03:53:39.323Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "2027 multifamily investment outlook shows improving fundamentals but uncertainty around AI adoption and political volatility, creating a complex decision environment for operators.",
+    "angle": "Operators need strategic clarity on market trends and competitive positioning as AI and policy uncertainty create planning challenges; market analysis and training on emerging tools become key conversation points.",
+    "play": "market-analysis",
+    "products": [
+      "market-analysis"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "RnZURFpMVmtvNU9HYz9vYz01",
+    "title": "From quarterly reports to real-time answers: what owners now expect from AI",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWFvZFVQaU1jcEJXajZDX0g4LUdkTHlaalhuNndPWFJPeTlrMDY4djVTTlpKR0RtVXV5alRkaDhMR0NtclJVM3NtNlNhTkhnamFfV2tQY3NYR2lYQTY1eDZNbmpxNU9HeWRiZFJiNUtOZWtRamJnTVA0eDhvQ3dNRHJRT0kzS0pDMTN1cVNYeDJocGxOVWJKT1ZWM2Q4UGlPQXNWX19GemxNTkh3Z3VKaVFvTDZLVko5OGc?oc=5",
+    "sourceName": "The Real Deal",
+    "publishedAt": "2026-12-09T12:19:00.000Z",
+    "analyzedAt": "2026-12-10T03:53:28.045Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Market expectations are shifting from quarterly reporting to real-time AI-driven insights for owners. Operators now demand live answers and predictive data to support decision-making.",
+    "angle": "Customers need real-time operational intelligence and AI-powered tools. Grace Hill's market-analysis (Hello Data) and AI assistant (Gracie) align with this shift and are expansion opportunities for existing customers.",
+    "play": "market-analysis",
+    "products": [
+      "market-analysis",
+      "policies"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "oVm1sWGVrSlNTMGRUP29jPTU",
+    "title": "Midwest multifamily market continues to show its strength",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmFReVNjcURVUG1TdkJqU3BtV0pYUU1TOGtOclZNS1VWRDhWTUJlejFiaTIzT2Y1dzFiYV9YaFRLSEZ1eTltbTNpVklWVTdFSG5zUVNCcVhiNDBnRkoyMU1hYnhNVzlYTEE3bFdYWUdCVEM0bUZoVU9sUXBzVEVhVmlXekJSS0dT?oc=5",
+    "sourceName": "REJournals",
+    "publishedAt": "2026-12-09T10:55:14.000Z",
+    "analyzedAt": "2026-12-10T03:53:39.323Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Midwest multifamily markets continue to demonstrate resilience and strength, offering a bright spot in the broader sector.",
+    "angle": "Regional market performance variations create a talking point for customers in strong markets and those competing in weaker regions; relevant for portfolio strategy conversations.",
+    "play": "market-analysis",
+    "products": [
+      "market-analysis"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "aE5tWTVNMnBYY2xWVj9vYz01",
+    "title": "Multifamily rent growth hits a snag in November",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYm14eTBHTm9QRlFLMGJrWWF1MDNweE5sMWhtVkVQLS1uRWoxZkFJb0w3QkpvekpnY2d4T0lNSS1rZWszSDBoQ2ZiMHQ4cXpwWFdBeDlPamVFa1RETGR6S1licVQwVHFjN2lmYjVhT1FWV1lMbTAzTWd1YjhlRGdfMDNhNmY5M2pXclVV?oc=5",
+    "sourceName": "Scotsman Guide",
+    "publishedAt": "2026-12-09T00:23:26.000Z",
+    "analyzedAt": "2026-12-10T03:53:39.323Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Multifamily rent growth slowed in November, signaling a shift in market dynamics that may affect pricing strategies and leasing urgency across the sector.",
+    "angle": "Softening rent growth creates an opportunity to discuss leasing and pricing strategies with customers; market data and competitive intelligence become more valuable as operators navigate tighter conditions.",
+    "play": "market-analysis",
+    "products": [
+      "market-analysis"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "NwSGJtUnBUbEpzVVE_b2M9NQ",
     "title": "Multifamily Developers See Opportunity, Obstacles Ahead in 2027",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0FIVDJRMkZMLVFKNWY5dXRSdG9sbGphaUItQVhPRndGZ0NidFF3dWtlZWRJUEI1WHhhWVlhR2pPeXQ0T2VoMVNSd3VpTnhIRU41NEhCbGx1TmlzMVNKZThUaTlPTEtYQkhrMEk1ZUFvMnFRdGo2RjEwT1gyRjkwZnlFV253dWwxbzRYUkRKQjMzdElVX0R2dkRKMWJSTHJJRmduaDhnVmFTbGtzc3pHbmRpTlJsUQ?oc=5",
