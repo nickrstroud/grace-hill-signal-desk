@@ -1,5 +1,57 @@
 [
   {
+    "id": "h2Y1U0MFQxQXRXV2M_b2M9NQ",
+    "title": "Should apartment operators accept rent by credit card? When it works and when it doesn’t",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWtsMWtYTmtLLUVvNEg2dnRHSm5YWjZpZkJ6Q0tpZDFiWGpZS3pnUHQxYkhPdUkzQjRLN24wcVhlbVJqRmc2X2U2WW5Gc3VvbS1fLVdRY1QwREpaUjJUZzk0R0taRGZYaWZyb2dUcjJDeWZLYVNtanRZYWZYQVhjUVE5dnFMMmEtWTRtUUJEZ1FqNkUwcGI0dVBhRFFWTlE5LUlQYV9qdzl2VkFGdlpPVjlXallwc0MxbzAtMjdhWFdQWldxNnNDd1l1dEhWNXhvcU40T1AtWWc?oc=5",
+    "sourceName": "Local News 8",
+    "publishedAt": "2026-12-12T10:57:46.000Z",
+    "analyzedAt": "2026-12-13T05:00:21.477Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "Article explores whether apartment operators should accept rent payments via credit card, weighing operational benefits against processing costs and cash flow implications.",
+    "angle": "Leasing operations and rent collection are core to operator efficiency; payment acceptance policy is a procedural decision that affects resident experience and operational costs.",
+    "play": "policies",
+    "products": [
+      "policies"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "4MFVFVkRTRGd0WjNjP29jPTU",
+    "title": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTExlZ2RGWWxzaW52c25oQnZZalpiaVZERkpBYkNuMDFJLTRzMU41WURFNWx0Z1Z4ZHRDUmZkSDJxRlE5OVJqeHhodjA2Q0ZLbGp1OFJ5cXdIMURNTHdjclFHUFJBZjJGWkVValNWQ0JlaWRLeTlRb0xXVEVtV2VOVF80UEVDSDgtZ3c?oc=5",
+    "sourceName": "The New York Times",
+    "publishedAt": "2026-12-12T10:01:13.000Z",
+    "analyzedAt": "2026-12-13T05:00:19.574Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "New York Times article on illegal apartments and tenant rights highlights growing regulatory scrutiny of unit legality and leasing practices.",
+    "angle": "Increased regulatory focus on unit compliance and tenant protections creates urgency around accurate policy communication and staff training on legal leasing requirements.",
+    "play": "policies",
+    "products": [
+      "policies",
+      "training"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ETVRnNVJUaGhOVUZCP29jPTU",
+    "title": "Long-vacant Hartford office building could become 285 apartments",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzlJZFlyNVhlVzJ6a0pIcTlMT2w5dEVLVTNPQ1FtblhwOG9xWHJ6Wk9HUEFQNDFjY2lGM3IyVjdzSS04c09nT25xTm5lOG00cHluNjc3YlF1c2wzUWJlYVk4UVdWN2djcUlNeDdoOG10S3RJY0ptelNiUzcwX2lmUEFEeS0xX1Y0azliTmZGbnJDMTg5RThhNUFB?oc=5",
+    "sourceName": "CTPost",
+    "publishedAt": "2026-12-12T09:03:33.000Z",
+    "analyzedAt": "2026-12-13T05:00:19.574Z",
+    "updateType": "expansion",
+    "relevance": 1,
+    "summary": "Long-vacant Hartford office building conversion to 285 apartments reflects adaptive reuse trends in the multifamily sector.",
+    "angle": "Office-to-residential conversions create new leasing and operations challenges for teams unfamiliar with residential property management.",
+    "play": "training",
+    "products": [
+      "training"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "RoNmNrUk1ORmh0VFE_b2M9NQ",
     "title": "Vinson & Elkins Advises Chiron Real Estate on $1.2B Portfolio Sale",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcEdzaDJra3FzYnZBanpoa2h3Ny1XSXlzWElhQUlyOU5fRHN6aER6RHRKZC1uNzdxdzMyVDMyS3BpQXlCb2JKWnVrTDl4ZUZtRWs1Tlcta210S3RZMmRpVF9kTjNuT1JDMVJTNjk4eS1mekVnbk95YV8zLV9MTC1lX0NadTV3Y2hzR2xqY24xWDN3aDh6ckRMNFhtTQ?oc=5",
@@ -216,6 +268,24 @@
     "relevance": 2,
     "summary": "Globest article identifies organizational compliance as the real risk in affordable housing operations, beyond regulatory technicalities.",
     "angle": "Affordable-housing operators need strong policy governance and staff training to manage compliance risk; this is a renewal/expansion conversation for operators managing affordable units.",
+    "play": "policies",
+    "products": [
+      "policies",
+      "training"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "Wk5Rak01WkhNeVoycz9vYz01",
+    "title": "Richmond landlord settles federal housing discrimination suit",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb19MRnlZQ1lwa3VCWlZGRERKRGEwdF8wOEttMTBNSHpWRk9OWGViS1Nrd19EcWZJdlhjenIxU25peDllemlnOGpDVFVZdW5fYkMyWjFhSWFqbWRNMElGbk5lS1NRenlTQTdCM3BVV3J5MGNGMEhaeTBiZDZNQjM5ZHMyZ2s?oc=5",
+    "sourceName": "VPM",
+    "publishedAt": "2026-12-10T10:00:29.000Z",
+    "analyzedAt": "2026-12-13T05:00:19.574Z",
+    "updateType": "legal",
+    "relevance": 2,
+    "summary": "Richmond landlord settles federal housing discrimination suit, highlighting ongoing fair-housing compliance risks in the sector.",
+    "angle": "Fair-housing litigation settlements underscore the need for robust compliance training and policy documentation to mitigate legal exposure.",
     "play": "policies",
     "products": [
       "policies",
@@ -524,6 +594,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "ucHNXVkJJYzI5MmR3P29jPTU",
+    "title": "Supes continue weighing Sauter proposal to limit rent increases",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZXIwdlA4RGNFZmoxUFJoai12S1Y0LTdoRTBlb2xFODFPZWZKQjVQeXhhNEFRbnRaVWdhcVhaVjBDVGdBd0NSUXlZaExTZFdySlUzTlJqSUJFQnZKaVZzWVI5SGtvYksxc2lKdEFiY1hCd09xVkRQcTFnVEFvUFpGSEtrdkRKTW9idlh6YnpoamRGaVhZbHlObGxlRFRLMFBvRGdvUmJFcE4zMHJqSU1yblVhNHVZdWVDRG5GS0hvOW40TDdOYWZWdlpfczZGanZpcTM4RVd6MlhGZXFIcnpsWVBIc292dw?oc=5",
+    "sourceName": "San Francisco Examiner",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "analyzedAt": "2026-12-13T05:00:19.574Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "San Francisco considering Sauter proposal to limit rent increases, adding to already-strict local rent-control environment.",
+    "angle": "Potential rent-increase caps require immediate updates to pricing policies and staff training on compliant renewal and fee communication.",
+    "play": "policies",
+    "products": [
+      "policies"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "NvelpYZHFRak5wTWc_b2M9NQ",
     "title": "What AI can catch in property inspections before damage spreads",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SdEhrejZObjhISGxkSUhpYzIwNTFnY0pQTGI0dkV1SnVrS0huVGlfVzB1YmFnZGdPei1acF80dVF1TExQMjJvaXlMMW5FNjZfWURHdHVTSGNDYVVxYmlSR0dTWEVOdkltNGdkZ0Zyc3ozZXdqQjNpMg?oc=5",
@@ -542,6 +629,21 @@
     "mentionedAccounts": []
   },
   {
+    "id": "xUjJScWFtZHVjRTluP29jPTU",
+    "title": "Jefferson Apartment Group, New York Life Investment Management Acquire Two Northern Virginia Apartment Communities",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc1lYRGhiT1Z3Q2praVpNbFJITjlGTm1sTGZIdW1oTlZDM21hWmlEWjZnZGFESUNPN25CcVZwVHBjR0xkZTdvNTV4aTVOVHptaUNtV2ZuRU1iVnhQTTA5REppOFo1dTl3SHZCUmFYSndJbGVLM0N5bmJzN0s0YW4wNHJZRUoyb1ZPRERTR2pfLWZxeHZRT0doaE5RUUlJaHo4WkRPd2ZqVXAtU2Jfd3VkSHplMGlRTHBkNjJuQVdtQ0xJMGliMHVHVlRGcmFnSmpnZG83OEhzQks1R2RqamducE9n?oc=5",
+    "sourceName": "Boston Real Estate Times",
+    "publishedAt": "2026-12-08T02:20:18.000Z",
+    "analyzedAt": "2026-12-13T05:00:19.574Z",
+    "updateType": "ma",
+    "relevance": 1,
+    "summary": "Jefferson Apartment Group and New York Life Investment Management acquire two Northern Virginia apartment communities.",
+    "angle": "M&A activity in Northern Virginia may signal changes in portfolio management, staffing, and operational priorities for affected properties.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
     "id": "OSVZWZDJhakpqU0VrP29jPTU",
     "title": "Allegheny County landlords could face relocation costs under new law",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjRUOGlaSWx2Nm00SzNEYWh4WWxUVE1ZUUNweGRIWEp3LVJrb2pnVXJmVnhZbWRSdXlpNkRuSEFEdDNUQnBvMG4yWVZrTXhhdkhWeXFlRzZNNDVTYzFHYXRsWEowWjI3T2ZnVk1VaE50M1lYRDRvc0ZDbVlhMXo0X0NGUXpiMnhVdTR2Q1l5emNsZWV6QUFYVHk1XzZiSkZVT0hLRWNGbTVFYXlLTTBRT3VmT1BaVFAzWk9kMXlXZXZtN2RLcDJ6U05oQW45MEFaZjNIVVd2ajJjSEk?oc=5",
@@ -557,6 +659,21 @@
       "policies",
       "training"
     ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "FZVTFwTUZkVlNFWmY_b2M9NQ",
+    "title": "News | Global Asset Management to buy DC waterfront site approved for nearly 900 apartments",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRXU2TEpoX1lZNzZYOUJoT1k4dG9ZMVFORTN3dTlPdGt5MXdyc0RKUnZvTUdIZ1F0OG80d1hiRVpoWUQ0SVp3NmpUWXR4TzUwMmdjT24xU1U0LVhsZnBIdGkzN2F1U1pZWTdLMHQ0VmUxbDRZeFI1Z2ptUk5yNGlXc3RyYnNWM3g2dE8tQTdWc3V4UnktUVp1cnQzbDNaaXU1Nm5RVjVDRDNDS2ZFZTV6MC14QVRGazZPRVZQYU1pMFdVSEZf?oc=5",
+    "sourceName": "CoStar",
+    "publishedAt": "2026-12-07T22:38:11.000Z",
+    "analyzedAt": "2026-12-13T05:00:19.574Z",
+    "updateType": "expansion",
+    "relevance": 1,
+    "summary": "Global Asset Management acquiring DC waterfront site approved for nearly 900 apartments signals continued multifamily development in a key market.",
+    "angle": "Signals multifamily growth in a competitive urban market; relevant for understanding regional leasing and operational challenges.",
+    "play": "none",
+    "products": [],
     "mentionedAccounts": []
   },
   {
