@@ -1,5 +1,22 @@
 [
   {
+    "id": "SE4yVDFWVFZtdFBPQT9vYz01",
+    "title": "Should apartment operators accept rent by credit card? When it works and when it doesn’t",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdnFITjdKUXItOXFxMHR1cC1mOXJGMUIwaFJ0eWgxdmdXZEdIMFRuYmppTjNJc2k4VXdkWGduZ0g2ZmlFWmhCZ2ZlM3FKMWpHUVlnS3ExMWQ2dGxaVTJVazhWcWVYaWoxZDhCN21fNkM3TUNoTVRCaEREVXJfM3JuZE9laDRqbUJ6X1dsQWlyR1lLS0lSVWpUZG1NZmZ2NUpLdGJaYl92cWdtcXNfVVVIclRRcktXSTdKVHRhaXEza0wyOEFtSlBMck13UnhEVHN2T1VTVmtPOA?oc=5",
+    "sourceName": "ABC17NEWS",
+    "publishedAt": "2026-12-13T18:04:37.000Z",
+    "analyzedAt": "2026-12-14T04:06:20.624Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "ABC17NEWS article explores whether apartment operators should accept credit card rent payments, covering operational and financial tradeoffs. Industry discussion on payment methods and rent collection practices.",
+    "angle": "Understanding evolving resident payment preferences and leasing operations affects how operators staff and train leasing teams on payment processing and resident communication.",
+    "play": "training",
+    "products": [
+      "training"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "h2Y1U0MFQxQXRXV2M_b2M9NQ",
     "title": "Should apartment operators accept rent by credit card? When it works and when it doesn’t",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWtsMWtYTmtLLUVvNEg2dnRHSm5YWjZpZkJ6Q0tpZDFiWGpZS3pnUHQxYkhPdUkzQjRLN24wcVhlbVJqRmc2X2U2WW5Gc3VvbS1fLVdRY1QwREpaUjJUZzk0R0taRGZYaWZyb2dUcjJDeWZLYVNtanRZYWZYQVhjUVE5dnFMMmEtWTRtUUJEZ1FqNkUwcGI0dVBhRFFWTlE5LUlQYV9qdzl2VkFGdlpPVjlXallwc0MxbzAtMjdhWFdQWldxNnNDd1l1dEhWNXhvcU40T1AtWWc?oc=5",
@@ -99,6 +116,24 @@
     "angle": "Rent collection methods and payment logistics are part of daily operational decisions; this reflects evolving leasing and service practices that may affect resident experience and fee structures.",
     "play": "none",
     "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "R0ZSVjI5SE9FOXZZdz9vYz01",
+    "title": "Manitoba Moves to Shield Renters from Paying Disputed Rent Hikes Before RTB Decisions",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZktReU1rMjM1aUV4V1hWX19TeUp1RjNQWUhhd1N2aUdEUkZIQ1dnR0hCc3NuTFZfeXNPc2h1b1k2ZHU3TFkxdVBYOHdRbGlzNjVPdHQ0bUpic0lrX1JEREZPNXcyV19wVUZQdjlsMmxDUjctZnNiYnI4NGd5YlVPbFRtWFRWVFRIRmVSYndiaFEyaUNtNnU5SnFHUW5sTlQtSURyV1ZMVzBvbUQxTkhJbDdicGFRV29HOE9vYw?oc=5",
+    "sourceName": "Frequency News",
+    "publishedAt": "2026-12-11T17:01:56.000Z",
+    "analyzedAt": "2026-12-14T04:06:20.624Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Manitoba introduces tenant protections requiring renters to withhold disputed rent increases pending rental tribunal decisions before rent hikes take effect. Regional rent-control and tenant-protection rule.",
+    "angle": "New rent-dispute procedures in Manitoba require operators to revise lease practices, rent-increase procedures, and staff training to comply with tenant protections.",
+    "play": "policies",
+    "products": [
+      "policies",
+      "training"
+    ],
     "mentionedAccounts": []
   },
   {
