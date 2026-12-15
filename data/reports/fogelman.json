@@ -17,5 +17,24 @@
         "publishedAt": "2026-08-19T07:00:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Fogelman",
+    "runAt": "2026-12-15T10:30:40.993Z",
+    "source": "daily",
+    "headline": "Fogelman leadership named in October 7 state inquiry—potential regulatory exposure requiring compliance and policy review support",
+    "signals": [
+      {
+        "category": "State Inquiry / Leadership",
+        "updateType": "regulatory",
+        "play": "policies",
+        "score": 0,
+        "summary": "Fogelman leadership has been named to head or appear in an October 7 state inquiry. The article headline suggests regulatory or investigative scrutiny at the state level, though details are limited. This signals potential compliance, policy, or operational review needs.",
+        "suggestedAction": "Reach out to Pattie Woods, VP of Training and Development, to understand the nature and scope of the inquiry. Offer a Policies review to ensure company procedures are compliant and current, and consider whether additional compliance training or policy acknowledgment reinforcement is needed across the organization.",
+        "sourceName": "JFeed",
+        "sourceLink": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iZ3FwQTNhck1xeTNEaXpWT25PY1dwamFNMVhqTkUtM2dwNmVoQ2N6N1pXQmcwQ21JOEw0UmdwbEpySWhMNG8zaEhtay1wWGF3czlaekpOeVN4ZC1oSTd6ZEU2MlFoN0QxZ0t5ellreVBrUGxVbVhR?oc=5",
+        "publishedAt": "2026-12-14T19:35:00.000Z"
+      }
+    ]
   }
 ]

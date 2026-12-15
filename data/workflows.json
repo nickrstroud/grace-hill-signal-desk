@@ -342,5 +342,74 @@
     },
     "doneWhen": "Multi-year Realync renewal signed and Training + Mystery Shopping pilot expansion agreed by [close date].",
     "generatedAt": "2026-12-08T02:45:18.019Z"
+  },
+  "a_15zj7sq": {
+    "signalId": "a_15zj7sq",
+    "account": "Dolben",
+    "signalTitle": "Portfolio Expansion - Naples, FL",
+    "play": "onboard_expand",
+    "goal": "Accelerate Realync adoption and expand Training coverage at the new Naples property by bundling video-tour onboarding with leasing and operations training, positioning for multi-year expansion across the portfolio.",
+    "owner": "Account Manager + Customer Success Manager",
+    "contactRole": "Vice President of Marketing",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Log signal in CRM: Portfolio expansion—Naples, FL 304-unit acquisition. Confirm operational status, leasing/ops team readiness, and current Realync rollout timeline.",
+          "Review Dolben account: 70+ communities, 4,000 Realync videos produced YTD, 400k+ views. Check which properties have completed regional Realync training; confirm Training solution is unowned whitespace.",
+          "Confirm renewal date and contract terms for Virtual Tools (Realync) to inform multi-year expansion option in act stage."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Brief Customer Success on Naples property status: when teams come online, known gaps in Realync familiarity, and leasing/ops staffing (especially turnover-prone leasing roles). Ask for recent customer feedback on video adoption friction or training effectiveness across existing properties.",
+          "Confirm Account Manager leads expansion play. If Training + Realync bundling exceeds current contract scope significantly, loop Director, Account Management to assess rescope risk and Sales involvement."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Email [VP of Marketing] with news: Dolben's Naples acquisition is a perfect moment to lock in Realync and Training adoption at scale. Mention their track record (4K videos, 400k views, contests driving performance) and how onsite training + Realync has become a differentiator. Ask about staffing timeline and training appetite for the new property."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Coordinate with [VP of Marketing] and leasing/ops leadership to schedule a launch kickoff (virtual or in-person regional training). Scope: Realync refresher for new team, turn-and-tour protocols, contest/accountability framework tailored to Naples property.",
+          "Present two options: (1) Multi-year expansion: add Training (leasing + operations library) across Naples + 1-2 high-turnover properties, bundled with Realync refresher and ongoing regional support (2-3 year term, pricing reflects portfolio scale). (2) Annual Training pilot: Naples-only leasing training for one year, then expand. Lead with multi-year; show ROI from existing video adoption (4K videos, contest lift).",
+          "Confirm coverage: which solutions cover Naples now, which properties get Training, term length, and pricing. Document as expansion opportunity in forecast."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log in CRM: Expansion opportunity—Training + Realync bundled at Naples, term option (multi-year preferred), forecast close by [date ~30 days]. Include multi-year option term length and renewal date tie-in.",
+          "Success measure: Training solution signed for Naples + at least one existing property, multi-year term agreed, and Naples onsite team completes regional training within 60 days of go-live. Close loop with CS when first video tours are live."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Dolben's Naples Expansion: Realync + Training Launch Plan",
+      "body": "Hi [VP of Marketing],\n\nCongratulations on the Naples acquisition. Your track record with Realync—4,000 videos and 400k+ views—shows how onsite teams and video-driven contests drive leasing performance. This is the perfect moment to onboard Naples teams with the same Training + Realync playbook that's working across your portfolio.\n\nWe'd like to help accelerate adoption at Naples and expand Training coverage to 1-2 of your highest-turnover properties. Regional training, turn-and-tour protocols, and performance tracking built in.\n\nWhen does the Naples leasing team come online? Let's schedule a launch kickoff.\n\nBest,\n[Your name]"
+    },
+    "slack": "Dolben acquired a 304-unit Naples property (portfolio now 71+ communities). They use Realync heavily (4K videos, 400k views, contests). Training is unowned whitespace. Play: onboard_expand. Bundle Training + Realync refresher at Naples + 1-2 high-turnover properties, multi-year term. Account Manager leads; will confirm with [VP of Marketing] on team onboarding timeline and present multi-year vs. annual options. CS input needed on training friction and staffing readiness.",
+    "crmTask": {
+      "title": "Expansion: Naples 304-unit acquisition—Training + Realync bundle (71+ communities)",
+      "due": "In 7 days",
+      "notes": "Portfolio expansion signal (Naples, FL, 304 units). Dolben is Realync power user with strong adoption practices (in-person regional training, contests, 4K videos YTD). Training is unowned. Opportunity: bundle Training (leasing + ops) with Realync launch at Naples + expand to 1-2 existing properties, multi-year term. Next: validate Naples go-live date, confirm CS input on staffing/adoption readiness, engage [VP of Marketing] on launch kickoff, present multi-year expansion option."
+    },
+    "doneWhen": "Training solution signed for Naples + at least one existing Dolben property on a multi-year expansion term, and Naples onsite team scheduled for regional training within 30 days of this engagement.\"",
+    "generatedAt": "2026-12-15T10:31:03.946Z"
   }
 }

@@ -17,5 +17,24 @@
         "publishedAt": "2026-12-07T20:55:11.000Z"
       }
     ]
+  },
+  {
+    "company": "Dolben",
+    "runAt": "2026-12-15T10:30:46.244Z",
+    "source": "daily",
+    "headline": "Dolben expands Florida portfolio with 304-unit Naples acquisition; opportunity to onboard new property to training, mystery shopping, and reputation management",
+    "signals": [
+      {
+        "category": "Portfolio Expansion - Naples, FL",
+        "updateType": "expansion",
+        "play": "training",
+        "score": 1,
+        "summary": "Dolben acquired a 304-unit community in Naples, Florida, expanding its portfolio from 70+ to 71+ communities. New property will require onboarding of leasing and onsite teams to training protocols, particularly for Realync video-tour production given Dolben's established practice of in-person training and leasing contests tied to video performance.",
+        "suggestedAction": "Reach out to John Schroeder to confirm the Naples property is now operational, then coordinate with the leasing and operations leadership to schedule Training and Realync refresher sessions for the new team. Offer a 'new property launch bundle' that includes leasing training, turn-and-tour protocols, and regional training support to accelerate video adoption at the new site.",
+        "sourceName": "Multifamily & Affordable Housing Business",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT3ZLakRSRV9XMDQ1RGstWTdoN09zYm5zbkM4Q0toa1JqSVYwQjVWWWkwM0o5QTczcHhPc25rU0xaLThGM2FWTGlwYVlnX1NUT2wxeDJVR2JLakxtN3NyejRNX2pGY3pWUkw1M3J2MFdZLXllVC1qYWFuci1OU0w0WDl5dU1tUFNyOTg1ZXZKYWhhSVQzWWdveEhB?oc=5",
+        "publishedAt": "2026-12-14T13:00:00.000Z"
+      }
+    ]
   }
 ]
